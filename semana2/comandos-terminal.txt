@@ -1,0 +1,14 @@
+git clone URL_DE_TU_REPOSITORIO
+cd NOMBRE_DE_TU_REPOSITORIO
+pwd
+ls
+mkdir semana2
+cd semana2
+touch preguntas-semana2.txt
+touch comandos-terminal.txt
+touch reflexion-semana2.txt
+cd ..
+git status
+git add .
+git commit -m "Actividad semana 2"
+git push
